@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Product Dashboard</title>
+  <link rel="stylesheet" href="task8.css">
+</head>
+<body>
+
+<h1>🛍️ Product Dashboard</h1>
+
+<!-- Search + Filter -->
+<div class="controls">
+  <input type="text" id="search" placeholder="Search products...">
+
+  <select id="category">
+    <option value="all">All Categories</option>
+    <option value="men's clothing">Men</option>
+    <option value="women's clothing">Women</option>
+    <option value="electronics">Electronics</option>
+    <option value="jewelery">Jewelry</option>
+  </select>
+
+  <button onclick="sortLowHigh()">Price ↑</button>
+  <button onclick="sortHighLow()">Price ↓</button>
+
+  <button onclick="toggleCart()">🛒 Cart (<span id="cart-count">0</span>)</button>
+</div>
+
+<!-- Loader -->
+<p id="loader">Loading...</p>
+<p id="error" class="error"></p>
+
+<!-- Products -->
+<div id="products" class="product-container"></div>
+
+<!-- Cart Section -->
+<div id="cart-section" class="cart hidden">
+  <h2>🛒 Cart</h2>
+  <div id="cart-items"></div>
+  <h3>Total: ₹ <span id="total"></span></h3>
+</div>
+
+<script src="task8.js"></script>
+</body>
+</html>
